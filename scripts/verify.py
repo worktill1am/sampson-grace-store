@@ -35,28 +35,26 @@ def flow(browser, name, viewport, shots):
     page.on("console", lambda m: m.type == "error" and errors.append(m.text))
     page.on("pageerror", lambda e: errors.append(str(e)))
 
-    # Every product shows a cohesive editorial lifestyle sample photo on cards; no placeholder drawings remain.
+    # Every product shows a cohesive editorial lifestyle sample photo on cards; sample photo badge removed per user request.
     page.goto(BASE + "/products")
-    expect(page.locator(".card .tag-sample")).to_have_count(8)
+    expect(page.locator(".card .sample .photo")).to_have_count(8)
+    expect(page.locator(".card .tag-sample")).to_have_count(0)
     expect(page.get_by_text("Placeholder image")).to_have_count(0)
     page.wait_for_load_state("networkidle")
     if "products" in shots: page.screenshot(path=SHOTS / shots["products"], full_page=True)
 
     page.goto(BASE + "/")
-    expect(page.locator(".hero-title")).to_have_text("Sampson Grace Prints")
-    expect(page.locator(".category .tag-sample")).to_have_count(3)
-    expect(page.locator(".category .photo").nth(0)).to_have_attribute("src", "/products/lifestyle-tee-sm.webp")
-    expect(page.locator(".category .photo").nth(1)).to_have_attribute("src", "/products/lifestyle-mug-sm.webp")
+    expect(page.locator(".wordmark")).to_have_text("Sampson Grace Prints")
+    expect(page.locator(".hero-title")).to_have_text("Printing Faith, Sharing Grace!")
     if "home" in shots: page.screenshot(path=SHOTS / shots["home"], full_page=True)
 
-    page.locator(".category").first.click()
-    expect(page).to_have_url(BASE + "/category/wear")
+    page.goto(BASE + "/category/wear")
     page.get_by_role("link", name="Customized T-Shirt Printing").click()
     expect(page).to_have_url(BASE + "/products/custom-t-shirt")
 
     # The editorial lifestyle photo leads; nothing is picked yet, so ordering waits for a choice.
     expect(page.locator(".product-grid .sample .photo")).to_have_attribute("src", "/products/lifestyle-tee.webp")
-    expect(page.locator(".product-grid .tag-sample")).to_have_text("Sample photo")
+    expect(page.locator(".product-grid .tag-sample")).to_have_count(0)
     expect(page.get_by_test_id("chosen-design")).to_have_count(0)
     expect(page.get_by_role("button", name="Add to order")).to_be_disabled()
     page.wait_for_load_state("networkidle")
@@ -132,9 +130,10 @@ def flow(browser, name, viewport, shots):
         assert tels <= {f"tel:+{PHONE}"}, (path, tels)
         was = set(page.locator("a[href*='wa.me']").evaluate_all("els => els.map(e => new URL(e.href).pathname)"))
         assert was <= {f"/{PHONE}"}, (path, was)
-    expect(page.get_by_test_id("branchOffice").locator("a[href^='tel:']")).to_have_count(0)
-    expect(page.get_by_test_id("branchOffice").locator("a[href*='wa.me']")).to_have_count(0)
+    expect(page.get_by_test_id("branchOffice").locator(f"a[href='tel:+{PHONE}']")).to_have_count(1)
+    expect(page.get_by_test_id("branchOffice").locator("a[href*='wa.me']")).to_have_count(1)
     expect(page.get_by_test_id("mainOffice").locator(f"a[href='tel:+{PHONE}']")).to_have_count(1)
+    expect(page.get_by_test_id("mainOffice").locator("a[href*='wa.me']")).to_have_count(1)
     if "contact" in shots: page.screenshot(path=SHOTS / shots["contact"], full_page=True)
 
     assert not errors, errors

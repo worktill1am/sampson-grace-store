@@ -11,7 +11,7 @@ export const STRINGS = {
     pa: "ਵਿਸ਼ਵਾਸ · ਯਾਦਗਾਰੀ ਪ੍ਰਿੰਟ · ਪਵਿੱਤਰ ਮੌਕੇ",
   },
   heroDisplay: {
-    en: "Reverent Keepsakes & Custom Prints for Every Sacred Season.",
+    en: "Christian Gifts & Custom Prints for Every Sacred Season.",
     hi: "हर पवित्र अवसर और क्रिसमस के लिए सुंदर मसीही उपहार व कस्टम प्रिंट।",
     pa: "ਹਰ ਪਵਿੱਤਰ ਮੌਕੇ ਅਤੇ ਕ੍ਰਿਸਮਸ ਲਈ ਸੁੰਦਰ ਮਸੀਹੀ ਤੋਹਫ਼ੇ ਅਤੇ ਕਸਟਮ ਪ੍ਰਿੰਟ।",
   },
@@ -26,9 +26,9 @@ export const STRINGS = {
     pa: "ਕ੍ਰਿਸਮਸ, ਬਪਤਿਸਮਾ, ਵਿਆਹ ਅਤੇ ਚਰਚ ਸੰਗਤ",
   },
   intro: {
-    en: "Thoughtfully printed Bible verse frames, ceramic mugs, custom T-shirts, caps, keychains, and seasonal nativity gifts — crafted to order in Dera Bassi & Bhogpur, Punjab.",
-    hi: "बाइबल वचन फ़्रेम, सिरेमिक मग, कस्टम टी-शर्ट, कैप, कीचेन और क्रिसमस उपहार — डेरा बस्सी और भोगपुर, पंजाब में प्रेम से निर्मित।",
-    pa: "ਬਾਈਬਲ ਵਚਨ ਫ਼ਰੇਮ, ਸਿਰੇਮਿਕ ਮੱਗ, ਕਸਟਮ ਟੀ-ਸ਼ਰਟਾਂ, ਟੋਪੀਆਂ, ਕੀ-ਚੇਨ ਅਤੇ ਕ੍ਰਿਸਮਸ ਤੋਹਫ਼ੇ — ਡੇਰਾ ਬੱਸੀ ਅਤੇ ਭੋਗਪੁਰ, ਪੰਜਾਬ ਵਿੱਚ ਪਿਆਰ ਨਾਲ ਤਿਆਰ।",
+    en: "Thoughtfully printed Bible verse frames, ceramic mugs, customized t-shirts, caps, keychains, and seasonal nativity gifts — crafted to order in Dera Bassi & Bhogpur, Punjab.",
+    hi: "बाइबल वचन फ़्रेम, सिरेमिक मग, कस्टमाइज़्ड टी-शर्ट, कैप, कीचेन और क्रिसमस उपहार — डेरा बस्सी और भोगपुर, पंजाब में प्रेम से निर्मित।",
+    pa: "ਬਾਈਬਲ ਵਚਨ ਫ਼ਰੇਮ, ਸਿਰੇਮਿਕ ਮੱਗ, ਕਸਟਮਾਈਜ਼ਡ ਟੀ-ਸ਼ਰਟਾਂ, ਟੋਪੀਆਂ, ਕੀ-ਚੇਨ ਅਤੇ ਕ੍ਰਿਸਮਸ ਤੋਹਫ਼ੇ — ਡੇਰਾ ਬੱਸੀ ਅਤੇ ਭੋਗਪੁਰ, ਪੰਜਾਬ ਵਿੱਚ ਪਿਆਰ ਨਾਲ ਤਿਆਰ।",
   },
   giftsMotto: {
     en: "Gifts Inspired by Faith, Created with Love!",
@@ -36,9 +36,9 @@ export const STRINGS = {
     pa: "ਵਿਸ਼ਵਾਸ ਤੋਂ ਪ੍ਰੇਰਿਤ ਤੋਹਫ਼ੇ, ਪਿਆਰ ਨਾਲ ਬਣਾਏ!",
   },
   heroCaption: {
-    en: "Seasonal Focus · Nativity & Advent Keepsakes alongside Year-Round Custom Prints",
-    hi: "क्रिसमस और पूरे वर्ष के पवित्र अवसरों के लिए व्यक्तिगत मसीही उपहार",
-    pa: "ਕ੍ਰਿਸਮਸ ਅਤੇ ਪੂਰੇ ਸਾਲ ਦੇ ਪਵਿੱਤਰ ਮੌਕਿਆਂ ਲਈ ਨਿੱਜੀ ਮਸੀਹੀ ਤੋਹਫ਼ੇ",
+    en: "Christmas & Custom Christian Gifts for Every Occasion",
+    hi: "क्रिसमस और हर अवसर के लिए सुंदर मसीही उपहार",
+    pa: "ਕ੍ਰਿਸਮਸ ਅਤੇ ਹਰ ਮੌਕੇ ਲਈ ਸੁੰਦਰ ਮਸੀਹੀ ਤੋਹਫ਼ੇ",
   },
   trustPrivacy: {
     en: "On-device photo preview (never uploaded)",
@@ -60,7 +60,7 @@ export const STRINGS = {
   quickBag: { en: "Cart", hi: "कार्ट", pa: "ਕਾਰਟ" },
   language: { en: "Language", hi: "भाषा", pa: "ਭਾਸ਼ਾ" },
 
-  browse: { en: "Explore Keepsakes", hi: "उत्पाद देखें", pa: "ਉਤਪਾਦ ਵੇਖੋ" },
+  browse: { en: "Explore Gifts", hi: "उत्पाद देखें", pa: "ਉਤਪਾਦ ਵੇਖੋ" },
   chatWhatsApp: { en: "Chat on WhatsApp", hi: "WhatsApp पर बात करें", pa: "WhatsApp 'ਤੇ ਗੱਲ ਕਰੋ" },
   occasionsKicker: { en: "Gifting by Sacred Moment", hi: "अवसर के अनुसार उपहार", pa: "ਮੌਕੇ ਅਨੁਸਾਰ ਤੋਹਫ਼ੇ" },
   occasionsTitle: { en: "Curated for Life’s Milestones", hi: "हर खास अवसर के लिए चुने गए उपहार", pa: "ਹਰ ਖ਼ਾਸ ਮੌਕੇ ਲਈ ਚੁਣੇ ਗਏ ਤੋਹਫ਼ੇ" },
@@ -87,7 +87,7 @@ export const STRINGS = {
     pa: "ਅਸੀਂ WhatsApp 'ਤੇ ਡਿਜ਼ਾਈਨ ਅਤੇ ਕੀਮਤ ਪੱਕੀ ਕਰਾਂਗੇ, ਉਸ ਤੋਂ ਬਾਅਦ ਹੀ ਤੁਸੀਂ UPI ਨਾਲ ਭੁਗਤਾਨ ਕਰੋ।",
   },
 
-  allProducts: { en: "All Keepsakes & Prints", hi: "सभी उत्पाद", pa: "ਸਾਰੇ ਉਤਪਾਦ" },
+  allProducts: { en: "All Gifts & Prints", hi: "सभी उत्पाद", pa: "ਸਾਰੇ ਉਤਪਾਦ" },
   view: { en: "Personalize", hi: "देखें", pa: "ਵੇਖੋ" },
   customizable: { en: "Custom Photo & Verse", hi: "अपनी फ़ोटो और टेक्स्ट जोड़ें", pa: "ਆਪਣੀ ਫ਼ੋਟੋ ਅਤੇ ਲਿਖਤ ਜੋੜੋ" },
   priceOnRequest: { en: "Price on request", hi: "कीमत पूछें", pa: "ਕੀਮਤ ਪੁੱਛੋ" },
@@ -169,7 +169,7 @@ export const STRINGS = {
 
   aboutTitle: { en: "About Sampson Grace Prints", hi: "सैम्पसन ग्रेस प्रिंट्स के बारे में", pa: "ਸੈਮਸਨ ਗ੍ਰੇਸ ਪ੍ਰਿੰਟਸ ਬਾਰੇ" },
   about1: {
-    en: "Sampson Grace Prints is a Christian custom-print and keepsake workshop in Punjab. We craft personalized T-shirts, ceramic mugs, embroidered and printed caps, pocket keychains, and Bible verse photo frames alongside seasonal Christmas and church fellowship gifts.",
+    en: "Sampson Grace Prints is a Christian custom-print and gift workshop in Punjab. We craft customized t-shirts, ceramic mugs, embroidered and printed caps, pocket keychains, and Bible verse photo frames alongside seasonal Christmas and church fellowship gifts.",
     hi: "सैम्पसन ग्रेस प्रिंट्स पंजाब की एक मसीही प्रिंटिंग दुकान है। हम टी-शर्ट, मग, कैप, कीचेन और फ़ोटो फ़्रेम पर फ़ोटो, नाम और बाइबल वचन छापते हैं, और क्रिसमस उपहार व चर्च के लिए उपहार बनाते हैं।",
     pa: "ਸੈਮਸਨ ਗ੍ਰੇਸ ਪ੍ਰਿੰਟਸ ਪੰਜਾਬ ਦੀ ਇੱਕ ਮਸੀਹੀ ਪ੍ਰਿੰਟਿੰਗ ਦੁਕਾਨ ਹੈ। ਅਸੀਂ ਟੀ-ਸ਼ਰਟਾਂ, ਮੱਗਾਂ, ਟੋਪੀਆਂ, ਕੀ-ਚੇਨਾਂ ਅਤੇ ਫ਼ੋਟੋ ਫ਼ਰੇਮਾਂ 'ਤੇ ਫ਼ੋਟੋ, ਨਾਮ ਅਤੇ ਬਾਈਬਲ ਵਚਨ ਛਾਪਦੇ ਹਾਂ, ਅਤੇ ਕ੍ਰਿਸਮਸ ਤੋਹਫ਼ੇ ਅਤੇ ਚਰਚਾਂ ਲਈ ਤੋਹਫ਼ੇ ਬਣਾਉਂਦੇ ਹਾਂ।",
   },

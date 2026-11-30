@@ -13,7 +13,7 @@ export function Footer() {
         <section className="footer-col-brand">
           <div className="footer-brand-row">
             <span className="footer-seal">
-              <CrossEmblem size={22} />
+              <CrossEmblem size={30} />
             </span>
             <span className="footer-wordmark">Sampson Grace Prints</span>
           </div>

@@ -14,7 +14,7 @@ export type Office = {
   title: "mainOffice" | "branchOffice";
   person: L10n;
   address: string;
-  // Only offices with a confirmed number get one. The branch number is intentionally absent.
+  // Both offices use the confirmed shop number (83604 69833); the unconfirmed poster number remains omitted.
   phone?: { e164: string; display: string };
 };
 
@@ -29,6 +29,7 @@ export const OFFICES: Office[] = [
     title: "branchOffice",
     person: { en: "Pardeep Robert", hi: "परदीप रॉबर्ट", pa: "ਪਰਦੀਪ ਰੌਬਰਟ" },
     address: "#423, Ward no. 13, Shakti Nagar, Bhogpur, Jalandhar 144201, Punjab",
+    phone: { e164: PHONE_E164, display: PHONE_DISPLAY },
   },
 ];
 

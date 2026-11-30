@@ -2,7 +2,7 @@ import type { L10n } from "./i18n";
 
 export type Art = "tshirt" | "mug" | "cap" | "keychain" | "frame" | "gift" | "church" | "souvenir";
 
-export type OccasionId = "all" | "christmas" | "baptism" | "weddings" | "sympathy" | "easter" | "church";
+export type OccasionId = "all" | "christmas" | "milestones" | "church";
 
 export type Occasion = {
   id: OccasionId;
@@ -44,38 +44,23 @@ export const imageUrl = (image: string, size: "sm" | "lg") => `/products/${image
 export const OCCASIONS: Occasion[] = [
   {
     id: "all",
-    label: { en: "All Keepsakes", hi: "सभी उपहार", pa: "ਸਾਰੇ ਤੋਹਫ਼ੇ" },
+    label: { en: "All Gifts", hi: "सभी उपहार", pa: "ਸਾਰੇ ਤੋਹਫ਼ੇ" },
     note: { en: "Complete collection of custom & ready scripture prints", hi: "सभी कस्टम और तैयार बाइबल प्रिंट", pa: "ਸਾਰੇ ਕਸਟਮ ਅਤੇ ਤਿਆਰ ਬਾਈਬਲ ਪ੍ਰਿੰਟ" },
   },
   {
     id: "christmas",
-    label: { en: "Christmas & Advent", hi: "क्रिसमस व आगमन", pa: "ਕ੍ਰਿਸਮਸ ਅਤੇ ਆਗਮਨ" },
-    note: { en: "Nativity keepsakes, warm mugs & family gift sets", hi: "क्रिसमस उपहार सेट और मग", pa: "ਕ੍ਰਿਸਮਸ ਤੋਹਫ਼ੇ ਅਤੇ ਮੱਗ" },
+    label: { en: "Christmas", hi: "क्रिसमस", pa: "ਕ੍ਰਿਸਮਸ" },
+    note: { en: "Nativity gifts, warm mugs & family gift sets", hi: "क्रिसमस उपहार सेट और मग", pa: "ਕ੍ਰਿਸਮਸ ਤੋਹਫ਼ੇ ਅਤੇ ਮੱਗ" },
   },
   {
-    id: "baptism",
-    label: { en: "Baptism & Confirmation", hi: "बपतिस्मा व दृढ़ीकरण", pa: "ਬਪਤਿਸਮਾ ਅਤੇ ਪੁਸ਼ਟੀਕਰਨ" },
-    note: { en: "Personalized date keepsakes, verse frames & pocket tokens", hi: "नाम और तारीख वाले यादगार उपहार", pa: "ਨਾਮ ਅਤੇ ਤਾਰੀਖ ਵਾਲੇ ਯਾਦਗਾਰੀ ਤੋਹਫ਼ੇ" },
-  },
-  {
-    id: "weddings",
-    label: { en: "Christian Weddings", hi: "मसीही विवाह", pa: "ਮਸੀਹੀ ਵਿਆਹ" },
-    note: { en: "Framed couple portraits paired with covenant scripture", hi: "विवाह वचन फ़ोटो फ़्रेम और उपहार", pa: "ਵਿਆਹ ਵਚਨ ਫ਼ੋਟੋ ਫ਼ਰੇਮ ਅਤੇ ਤੋਹਫ਼ੇ" },
-  },
-  {
-    id: "sympathy",
-    label: { en: "Sympathy & Comfort", hi: "सांत्वना व स्मृति", pa: "ਹੌਸਲਾ ਅਤੇ ਯਾਦਗਾਰ" },
-    note: { en: "Psalm 23 frames & quiet words of peace and remembrance", hi: "भजन संहिता 23 फ़्रेम और सांत्वना उपहार", pa: "ਜ਼ਬੂਰ 23 ਫ਼ਰੇਮ ਅਤੇ ਹੌਸਲੇ ਦੇ ਤੋਹਫ਼ੇ" },
-  },
-  {
-    id: "easter",
-    label: { en: "Easter & Youth", hi: "ईस्टर व युवा संगति", pa: "ਈਸਟਰ ਅਤੇ ਯੂਥ ਸੰਗਤ" },
-    note: { en: "Resurrection tees, scripture caps & fellowship giveaways", hi: "टी-शर्ट, कैप और युवा संगति उपहार", pa: "ਟੀ-ਸ਼ਰਟਾਂ, ਟੋਪੀਆਂ ਅਤੇ ਯੂਥ ਤੋਹਫ਼ੇ" },
+    id: "milestones",
+    label: { en: "Weddings & Baptism", hi: "विवाह व बपतिस्मा", pa: "ਵਿਆਹ ਅਤੇ ਬਪਤਿਸਮਾ" },
+    note: { en: "Baptism gifts, wedding frames & pocket tokens", hi: "विवाह और बपतिस्मा के उपहार", pa: "ਵਿਆਹ ਅਤੇ ਬਪਤਿਸਮੇ ਦੇ ਤੋਹਫ਼ੇ" },
   },
   {
     id: "church",
-    label: { en: "Church & Choir Bulk", hi: "चर्च व क्वायर थोक ऑर्डर", pa: "ਚਰਚ ਅਤੇ ਕੁਆਇਰ ਥੋਕ ਆਰਡਰ" },
-    note: { en: "Congregation welcome kits, Sunday totes & retreat wear", hi: "चर्च के नाम और वचन वाले सामूहिक उपहार", pa: "ਚਰਚ ਦੇ ਨਾਮ ਅਤੇ ਵਚਨ ਵਾਲੇ ਸਮੂਹਿਕ ਤੋਹਫ਼ੇ" },
+    label: { en: "Church Gifts", hi: "चर्च उपहार", pa: "ਚਰਚ ਤੋਹਫ਼ੇ" },
+    note: { en: "Congregation welcome kits, Sunday totes & retreat wear", hi: "चर्च के नाम और वचन वाले उपहार", pa: "ਚਰਚ ਦੇ ਨਾਮ ਅਤੇ ਵਚਨ ਵਾਲੇ ਤੋਹਫ਼ੇ" },
   },
 ];
 
@@ -122,7 +107,7 @@ export const PRODUCTS: Product[] = [
   {
     slug: "custom-t-shirt",
     category: "wear",
-    occasions: ["easter", "church", "christmas"],
+    occasions: ["christmas", "church"],
     badge: "Best Seller",
     name: { en: "Customized T-Shirt Printing", hi: "कस्टमाइज़्ड टी-शर्ट प्रिंटिंग", pa: "ਕਸਟਮਾਈਜ਼ਡ ਟੀ-ਸ਼ਰਟ ਪ੍ਰਿੰਟਿੰਗ" },
     blurb: {
@@ -155,7 +140,7 @@ export const PRODUCTS: Product[] = [
   {
     slug: "custom-cap",
     category: "wear",
-    occasions: ["easter", "church", "baptism"],
+    occasions: ["church", "milestones"],
     badge: "6 Colors",
     name: { en: "Customized Caps", hi: "कस्टमाइज़्ड कैप", pa: "ਕਸਟਮਾਈਜ਼ਡ ਟੋਪੀਆਂ" },
     blurb: {
@@ -188,7 +173,7 @@ export const PRODUCTS: Product[] = [
   {
     slug: "printed-coffee-mug",
     category: "keepsakes",
-    occasions: ["christmas", "baptism", "weddings", "sympathy"],
+    occasions: ["christmas", "milestones"],
     badge: "Best Seller",
     name: { en: "Printed Coffee Mugs", hi: "प्रिंटेड कॉफ़ी मग", pa: "ਪ੍ਰਿੰਟਡ ਕੌਫ਼ੀ ਮੱਗ" },
     blurb: {
@@ -221,7 +206,7 @@ export const PRODUCTS: Product[] = [
   {
     slug: "bible-verse-photo-frame",
     category: "keepsakes",
-    occasions: ["weddings", "baptism", "sympathy", "christmas"],
+    occasions: ["christmas", "milestones"],
     badge: "Heirloom Gift",
     name: { en: "Bible Verse Photo Frames", hi: "बाइबल वचन फ़ोटो फ़्रेम", pa: "ਬਾਈਬਲ ਵਚਨ ਫ਼ੋਟੋ ਫ਼ਰੇਮ" },
     blurb: {
@@ -250,11 +235,11 @@ export const PRODUCTS: Product[] = [
   {
     slug: "personalized-keychain",
     category: "keepsakes",
-    occasions: ["baptism", "easter", "christmas", "church"],
+    occasions: ["christmas", "milestones", "church"],
     badge: "Stocking Stuffer",
     name: { en: "Personalized Keychains", hi: "पर्सनलाइज़्ड कीचेन", pa: "ਪਰਸਨਲਾਈਜ਼ਡ ਕੀ-ਚੇਨ" },
     blurb: {
-      en: "Pocket keepsake keychains printed with beloved verses, names, or a miniature portrait.",
+      en: "Pocket gift keychains printed with beloved verses, names, or a miniature portrait.",
       hi: "आपकी फ़ोटो या नाम वाली कीचेन।",
       pa: "ਤੁਹਾਡੀ ਫ਼ੋਟੋ ਜਾਂ ਨਾਮ ਵਾਲੀ ਕੀ-ਚੇਨ।",
     },
@@ -286,7 +271,7 @@ export const PRODUCTS: Product[] = [
     badge: "Christmas",
     name: { en: "Christian Christmas Gifts", hi: "मसीही क्रिसमस उपहार", pa: "ਮਸੀਹੀ ਕ੍ਰਿਸਮਸ ਤੋਹਫ਼ੇ" },
     blurb: {
-      en: "Seasonal nativity keepsakes, ornaments, and gift boxes curated for family, choir, and church.",
+      en: "Seasonal nativity gifts, ornaments, and gift boxes curated for family, choir, and church.",
       hi: "परिवार, दोस्तों और चर्च के लिए क्रिसमस उपहार।",
       pa: "ਪਰਿਵਾਰ, ਦੋਸਤਾਂ ਅਤੇ ਚਰਚ ਲਈ ਕ੍ਰਿਸਮਸ ਤੋਹਫ਼ੇ।",
     },
@@ -308,7 +293,7 @@ export const PRODUCTS: Product[] = [
   {
     slug: "church-gifts",
     category: "christmas-church",
-    occasions: ["church", "easter", "christmas"],
+    occasions: ["church", "christmas"],
     badge: "Bulk Orders",
     name: { en: "Customized Gifts for Churches", hi: "चर्च के लिए कस्टमाइज़्ड उपहार", pa: "ਚਰਚਾਂ ਲਈ ਕਸਟਮਾਈਜ਼ਡ ਤੋਹਫ਼ੇ" },
     blurb: {
@@ -334,7 +319,7 @@ export const PRODUCTS: Product[] = [
   {
     slug: "christian-souvenirs",
     category: "christmas-church",
-    occasions: ["baptism", "weddings", "sympathy", "easter"],
+    occasions: ["milestones"],
     badge: "Milestones",
     name: { en: "Personalized Christian Souvenirs", hi: "पर्सनलाइज़्ड मसीही स्मृति-चिह्न", pa: "ਪਰਸਨਲਾਈਜ਼ਡ ਮਸੀਹੀ ਯਾਦਗਾਰੀ ਚੀਜ਼ਾਂ" },
     blurb: {
@@ -343,7 +328,7 @@ export const PRODUCTS: Product[] = [
       pa: "ਨਾਮ, ਤਾਰੀਖ ਜਾਂ ਵਚਨ ਨਾਲ ਬਣੀਆਂ ਯਾਦਗਾਰੀ ਚੀਜ਼ਾਂ।",
     },
     craftNote: {
-      en: "Thoughtful keepsakes for baptisms, confirmations, wedding favors & memorial services.",
+      en: "Thoughtful gifts for baptisms, confirmations, wedding favors & memorial services.",
       hi: "बपतिस्मा, विवाह और स्मृति सभाओं के लिए यादगार भेंट।",
       pa: "ਬਪਤਿਸਮਾ, ਵਿਆਹ ਅਤੇ ਯਾਦਗਾਰੀ ਸਭਾਵਾਂ ਲਈ ਤੋਹਫ਼ੇ।",
     },

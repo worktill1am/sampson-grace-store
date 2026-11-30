@@ -3,8 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
-import { whatsappUrl } from "@/lib/config";
-import { CloseIcon, CrossEmblem, MenuIcon, ToteIcon, WhatsAppIcon } from "./Icons";
+import { CloseIcon, CrossEmblem, MenuIcon, ToteIcon } from "./Icons";
 import { useCart, useLang } from "./Providers";
 
 const NAV = [
@@ -39,12 +38,6 @@ export function Header() {
 
   return (
     <>
-      <div className="announcement-strip">
-        <div className="wrap announcement-inner">
-          <span>CHRISTMAS &amp; CUSTOM FAITH KEEPSAKES · DIRECT WHATSAPP ORDERING · PAY AFTER PROOF</span>
-        </div>
-      </div>
-
       <header className="site-header">
         <div className="wrap header-top-row">
           <div className="header-left-slot">
@@ -56,15 +49,11 @@ export function Header() {
             >
               <MenuIcon size={20} />
             </button>
-            <a href={whatsappUrl()} target="_blank" rel="noreferrer" className="header-wa-link">
-              <WhatsAppIcon size={15} />
-              <span>WhatsApp Studio</span>
-            </a>
           </div>
 
           <Link href="/" className="brand-link">
             <span className="brand-seal">
-              <CrossEmblem size={26} />
+              <CrossEmblem size={30} />
             </span>
             <span className="wordmark">Sampson Grace Prints</span>
           </Link>

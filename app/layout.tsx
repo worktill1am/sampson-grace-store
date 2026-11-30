@@ -4,6 +4,7 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { OrderDrawer } from "@/components/OrderDrawer";
 import { Providers } from "@/components/Providers";
+import { Snowfall } from "@/components/Snowfall";
 import "./globals.css";
 
 const display = Cinzel({
@@ -28,7 +29,7 @@ const sans = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   title: "Sampson Grace Prints · Printing Faith, Sharing Grace!",
   description:
-    "Heirloom Christian keepsakes and custom printing in Punjab: Bible verse photo frames, ceramic mugs, T-shirts, caps, keychains, baptism & wedding favors, and Christmas gifts.",
+    "Christian gifts and custom printing in Punjab: Bible verse photo frames, ceramic mugs, customized t-shirts, caps, keychains, baptism & wedding favors, and Christmas gifts.",
 };
 
 export const viewport: Viewport = {
@@ -51,6 +52,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </svg>
         <div className="paper-grain-layer" aria-hidden="true" />
         <Providers>
+          <Snowfall />
           <Header />
           <OrderDrawer />
           <main className="main-shell">{children}</main>

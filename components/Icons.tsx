@@ -2,16 +2,17 @@ import type { SVGProps } from "react";
 
 type IconProps = SVGProps<SVGSVGElement> & { size?: number };
 
-/** Jerusalem / medieval flared cross emblem */
-export function CrossEmblem({ size = 18, ...props }: IconProps) {
+/** Crisp flared Latin cross emblem */
+export function CrossEmblem({ size = 30, ...props }: IconProps) {
   return (
-    <svg viewBox="0 0 24 24" width={size} height={size} fill="none" stroke="currentColor" strokeWidth={1.6} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
-      <path d="M12 3v18M6.5 9.2h11" />
-      <path d="M10.2 3.4h3.6M10.2 20.6h3.6M6.8 7.5v3.4M17.2 7.5v3.4" strokeWidth={1.2} />
-      <circle cx="8.6" cy="5.8" r="0.85" fill="currentColor" stroke="none" />
-      <circle cx="15.4" cy="5.8" r="0.85" fill="currentColor" stroke="none" />
-      <circle cx="8.6" cy="13.2" r="0.85" fill="currentColor" stroke="none" />
-      <circle cx="15.4" cy="13.2" r="0.85" fill="currentColor" stroke="none" />
+    <svg viewBox="0 0 24 24" width={size} height={size} fill="none" aria-hidden="true" {...props}>
+      <path
+        d="M10.3 2.5h3.4l-.45 5.65H18.5v3.4l-5.25-.45.45 10.4h-3.4l.45-10.4-5.25.45v-3.4h5.25L10.3 2.5Z"
+        fill="currentColor"
+        stroke="#D9B45C"
+        strokeWidth={0.9}
+        strokeLinejoin="round"
+      />
     </svg>
   );
 }
